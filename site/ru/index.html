@@ -3,29 +3,19 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script>
-      document.documentElement.classList.add('js-reveal');
-      // Страховка: если бандл так и не загрузился (блокировщик, сеть, 404),
-      // снимаем js-reveal — пререндеренный контент показывается без анимации.
-      setTimeout(function () {
-        if (!document.documentElement.hasAttribute('data-hydrated')) {
-          document.documentElement.classList.remove('js-reveal');
-        }
-      }, 2500);
-    </script>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#f4f6fa" />
+    <meta name="description" content="Портфолио Евгения, монтажёра и моушн-дизайнера. Видео для бизнеса и YouTube, разборы и рекламная графика." />
+    <title>FARE — видеомонтаж и моушн-дизайн</title>
+    <link rel="icon" href="/media/mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="/src/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/src/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/data/hot.json" as="fetch" crossorigin="anonymous" />
-    <title>FARE — Монтаж длинных роликов и моушн-графика</title>
-    <meta name="description" content="Монтаж длинных YouTube-роликов и моушн-графика. Весь post-production: сборка, графика, звук, цвет. Ролик на 10 минут — неделя от старта." />
-    <meta name="theme-color" content="#FBFCFD" />
-    <link rel="canonical" href="https://fareeditor.com/ru/" />
-    <link rel="alternate" hreflang="en" href="https://fareeditor.com/" />
-    <link rel="alternate" hreflang="ru" href="https://fareeditor.com/ru/" />
-    <link rel="alternate" hreflang="x-default" href="https://fareeditor.com/" />
+    <link rel="alternate" hreflang="en" href="%BASE_URL%" />
+    <link rel="alternate" hreflang="ru" href="%BASE_URL%ru/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="FARE — Монтаж длинных роликов и моушн-графика" />
-    <meta property="og:description" content="Весь post-production в одних руках." />
-    <meta property="og:image" content="https://fareeditor.com/media/og-v3.png" />
+    <meta property="og:title" content="FARE — видеомонтаж и моушн-дизайн" />
+    <meta property="og:description" content="Портфолио Евгения, монтажёра и моушн-дизайнера. Видео для бизнеса и YouTube, разборы и рекламная графика." />
+    <meta property="og:image" content="https://fareeditor.github.io/portfolio-astra/media/share.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>

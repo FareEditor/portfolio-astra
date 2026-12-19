@@ -1,0 +1,227 @@
+{
+  "version": "30d507678142df40",
+  "stats": {
+    "items": [
+      {
+        "value": "3+",
+        "value_en": "3+",
+        "label_ru": "года опыта",
+        "label_en": "years of experience"
+      },
+      {
+        "value": "100+",
+        "value_en": "100+",
+        "label_ru": "выполненных проектов",
+        "label_en": "projects delivered"
+      },
+      {
+        "value": "10+",
+        "value_en": "10+",
+        "label_ru": "довольных клиентов",
+        "label_en": "happy clients"
+      },
+      {
+        "value": "24ч",
+        "value_en": "24h",
+        "label_ru": "время ответа",
+        "label_en": "reply time"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "slug": "talking-head",
+      "published": true,
+      "order": 1,
+      "title_ru": "Говорящая голова",
+      "title_en": "Talking Head",
+      "blurb_ru": "Говорящая голова это один из самых ходовых форматов роликов. Здесь нет права на ошибку. И поэтому я не ошибаюсь.",
+      "blurb_en": "The \"talking head\" is one of the most common video formats. There is no room for error here. And that is why I don't make mistakes.",
+      "aspect": "16:9",
+      "works": [
+        {
+          "slug": "ganzha-flowwow",
+          "published": true,
+          "category": "talking-head",
+          "featured": true,
+          "order": 1,
+          "client": "Глеб Ганжа",
+          "client_en": "Gleb Ganzha",
+          "format": "YouTube",
+          "format_en": "YouTube",
+          "duration": "31:00",
+          "duration_en": "31:00",
+          "title_ru": "Экономика бизнеса на языке монтажа",
+          "title_en": "Business Economics Through Visual Storytelling",
+          "body_ru": "Смонтировал ролик с разбором бизнес-модели Flowwow, её конкуренции с Яндексом и перспектив дальнейшего развития компании.\n\nОсновной задачей было сохранить визуальный стиль канала, адаптировав его под собственный подход к монтажу. Особое внимание уделил подбору релевантных футажей и созданию моушн-графики, сохранив привычный зрителю формат повествования.",
+          "body_en": "Edited a video exploring Flowwow’s business model, its competition with Yandex, and the company’s future prospects.\n\nThe main objective was to preserve the channel’s established visual identity while incorporating my own editing approach. Particular attention was paid to selecting relevant footage and creating motion graphics while maintaining the familiar storytelling format for the channel’s audience.",
+          "youtube_id": "D0MLJPan-OI",
+          "thumbnail": "https://media.fareeditor.com/works/flowwow-preview.cbf9c370ce25.webp"
+        },
+        {
+          "slug": "sushnev-money",
+          "published": true,
+          "category": "talking-head",
+          "featured": false,
+          "order": 2,
+          "client": "Валентин Сушнев",
+          "client_en": "Valentin Sushnev",
+          "format": "YouTube",
+          "format_en": "YouTube",
+          "duration": "9:30",
+          "duration_en": "9:30",
+          "title_ru": "Продающая графика для продающего видео",
+          "title_en": "Making the numbers land",
+          "body_ru": "В ролике про заработок на ютубе больший смысл в заработке. Я разработал стиль инфографики персонализированно под канал, чтобы каждый элемент дизайна появлялся в нужный момент и усилил графику саунд-дизайном.",
+          "body_en": "A video about money where half the meaning lives in the figures. Built a custom infographic system for the channel so every number hits the screen exactly when it's spoken, then tied it into the pacing and sound design.",
+          "youtube_id": "kli9SjiCXG4",
+          "thumbnail": "https://media.fareeditor.com/works/fl-1.8a37b2cf9fac.webp"
+        },
+        {
+          "slug": "bazis-development",
+          "published": true,
+          "category": "talking-head",
+          "featured": false,
+          "order": 3,
+          "client": "Базис Недвижимость",
+          "client_en": "Real estate developer",
+          "format": "Корпоративный YouTube",
+          "format_en": "Corporate YouTube",
+          "duration": "10:00",
+          "duration_en": "10:00",
+          "title_ru": "Повышение удержания на скучной теме",
+          "title_en": "Holding attention on a subject nobody finds exciting",
+          "body_ru": "Цифровизация девелопмента в застройке это материал с которого так и манит выйти. Я перестроил темп повествования, добавил визуальную графику, а также пометил акценты на тезисах спикера. Зритель может смотреть без слов и не выходит спустя две минуты.",
+          "body_en": "Digital transformation in property development — the kind of topic people drop two minutes in. Rebuilt the pacing, added interface animation and accent graphics on the speaker's key points. Viewers stay to the end.",
+          "youtube_id": "kquBMQTlAqA",
+          "thumbnail": "https://media.fareeditor.com/works/fl-2.d3c34cff39a1.webp"
+        }
+      ]
+    },
+    {
+      "slug": "motion-graphics",
+      "published": true,
+      "order": 3,
+      "title_ru": "Моушн-дизайн",
+      "title_en": "Motion-Design",
+      "blurb_ru": "Порой анимация это лучший способ показать задумку автора. Здесь собраны такие работы.",
+      "blurb_en": "Sometimes, animation is the best way to convey the author's vision. A collection of such works is presented here.",
+      "aspect": "16:9",
+      "works": [
+        {
+          "slug": "hitok-investigation",
+          "published": true,
+          "category": "motion-graphics",
+          "featured": false,
+          "order": 3,
+          "client": "HitOK",
+          "client_en": "Gaming",
+          "format": "Гейминг",
+          "format_en": "YouTube",
+          "duration": "фрагмент",
+          "duration_en": "excerpt",
+          "title_ru": "Визуал с нуля, без единого кадра исходника",
+          "title_en": "Built from nothing but text",
+          "body_ru": "На входе — только текст расследования. Построил весь видеоряд: 3D-элементы, трекинг скриншотов, кастомная графика под каждый поворот сюжета.",
+          "body_en": "The source material was a written investigation — not a single frame of footage. Created the entire visual track: 3D elements, screenshot tracking, custom graphics for every turn in the story.",
+          "youtube_id": "QU5TJkF0YRQ",
+          "thumbnail": "https://media.fareeditor.com/works/mg-1.c07b756cc705.webp"
+        },
+        {
+          "slug": "ganzha-pre-roll",
+          "published": true,
+          "category": "motion-graphics",
+          "featured": false,
+          "order": 4,
+          "client": "Глеб Ганжа",
+          "client_en": "Gleb Ganzha",
+          "format": "YouTube",
+          "format_en": "YouTube",
+          "duration": "0:40",
+          "duration_en": "0:40",
+          "title_ru": "Видео в роли главного магнита",
+          "title_en": "Video as the Main Attraction",
+          "body_ru": "Разработал пре-ролл к локальному мероприятию от Т-Банка. Адаптировал графику клиента к запросу банка создав притягивающий и узнаваемый образ",
+          "body_en": "Created a pre-roll ad for a local event sponsored by T-Bank. Adapted the client’s graphics to meet the bank’s requirements, crafting a distinctive and engaging visual identity.",
+          "youtube_id": "MV98o7WQR8s",
+          "thumbnail": "https://media.fareeditor.com/works/ganzha-pre-roll.66e9c65f68c7.webp"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "slug": "sample-one",
+      "published": true,
+      "order": 1,
+      "channel_name": "Сергей Фомин",
+      "quote_ru": "С Евгением удобно работать: уже на следующий день получаю черновой вариант монтажа, а с учётом доработок ролик продолжительностью 15-20 минут обычно готов в течение двух дней. Отдельно отмечу высокий уровень графических элементов, работу со звуком, быструю реакцию на замечания и постоянную обратную связь в процессе работы.",
+      "quote_en": "Evgeny is easy to work with: I get a first cut the very next day, and, including revisions, a 15–20 minute video is usually ready within two days. I would also highlight the high quality of the graphics, the sound work, the quick response to feedback, and the constant communication throughout the process.",
+      "channel_topic_ru": "Финансы и облигации",
+      "channel_topic_en": "Finance",
+      "top_metric_value": "8",
+      "top_metric_label_ru": "закрытых проекта",
+      "top_metric_label_en": "Projects completed",
+      "logo": "https://media.fareeditor.com/clients/fomin.219eb6695473.webp",
+      "metric_1_type": "graphics-elements",
+      "metric_1_value_ru": "20+",
+      "metric_1_value_en": "20+",
+      "metric_2_type": "turnaround-time",
+      "metric_2_value_ru": "2 дня",
+      "metric_2_value_en": "2 days",
+      "metric_3_type": "on-time-delivery",
+      "metric_3_value_ru": "100% работ",
+      "metric_3_value_en": "100% of projects"
+    }
+  ],
+  "metricTypes": [
+    {
+      "slug": "runtime-before-after",
+      "order": 1,
+      "label_ru": "Хронометраж",
+      "label_en": "Runtime"
+    },
+    {
+      "slug": "revision-count",
+      "order": 2,
+      "label_ru": "Правок до финала",
+      "label_en": "Revisions"
+    },
+    {
+      "slug": "turnaround-time",
+      "order": 3,
+      "label_ru": "Срок сдачи",
+      "label_en": "Turnaround"
+    },
+    {
+      "slug": "video-retention",
+      "order": 4,
+      "label_ru": "Удержание ролика",
+      "label_en": "Video retention"
+    },
+    {
+      "slug": "graphics-elements",
+      "order": 5,
+      "label_ru": "Элементов графики",
+      "label_en": "Graphics elements"
+    },
+    {
+      "slug": "compression-ratio",
+      "order": 6,
+      "label_ru": "Сжатие материала",
+      "label_en": "Footage ratio"
+    },
+    {
+      "slug": "platform-versions",
+      "order": 7,
+      "label_ru": "Версий под площадки",
+      "label_en": "Platform versions"
+    },
+    {
+      "slug": "on-time-delivery",
+      "order": 8,
+      "label_ru": "Сдано в срок",
+      "label_en": "On time"
+    }
+  ]
+}

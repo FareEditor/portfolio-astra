@@ -1,0 +1,442 @@
+{
+  "version": "b165f9b0bad76682",
+  "content": {
+    "ru": {
+      "contact": {
+        "project_type": [
+          {
+            "value": "long_form",
+            "label": "Длинный ролик (10+ минут)"
+          },
+          {
+            "value": "motion_graphics",
+            "label": "Моушн-графика"
+          },
+          {
+            "value": "series",
+            "label": "Серия роликов"
+          },
+          {
+            "value": "other",
+            "label": "Другое"
+          }
+        ],
+        "success": "Заявка отправлена. Ожидайте ответа в течение суток",
+        "micro": "Данные использую только чтобы ответить на заявку. Храню 90 дней, потом удаляю.",
+        "noscript": "В вашем браузере отсутствует JavaScript поэтому форма не работает. Включите JavaScript если выключали его вручную, или используйте браузер с его поддержкой (Chrome или Firefox). В качестве альтернативы можете написать мне сами нажав на одну из карточек снизу",
+        "budget": [
+          {
+            "value": "200_500",
+            "label": "200–500 $"
+          },
+          {
+            "value": "500_1000",
+            "label": "500–1000 $"
+          },
+          {
+            "value": "1000_2000",
+            "label": "1000–2000 $"
+          },
+          {
+            "value": "2000_plus",
+            "label": "2000+ $"
+          }
+        ],
+        "hint": "Напишите конкретную соцсеть и юзернейм в ней. Например: @FareEditor в Телеграме",
+        "error": "Не удалось отправить. Проверьте соединение и попробуйте ещё раз — или напишите напрямую в Telegram.",
+        "eyebrow": "СВЯЗАТЬСЯ СО МНОЙ",
+        "text": "Опишите кратко вашу задачу.",
+        "button": "Отправить заявку",
+        "choose": "Выберите",
+        "title": "Расскажите про свой проект",
+        "sending": "Отправляю",
+        "required": "Обязательное поле",
+        "labels": {
+          "name": "Как вас зовут",
+          "contact": "Как с вами связаться?",
+          "project_type": "Какой у вас типаж проекта?",
+          "budget": "Ваши бюджеты?",
+          "message": "Кратко опишите задачу"
+        }
+      },
+      "nav": [
+        "Мои работы",
+        "Как работаем",
+        "Почему я",
+        "Связь со мной"
+      ],
+      "why": {
+        "eyebrow": "ПОЧЕМУ СТОИТ РАБОТАТЬ СО МНОЙ?",
+        "title": "Со мной вы получаете не только работающий монтаж. Вот мои бенефиты",
+        "items": [
+          {
+            "title": "Никакого генеративного нейрослопа",
+            "body": "Я не использую генеративный ИИ если вы об этом явно не просите. Ни апскейла, ни синтезированных голосов, ни нейрокартинок. Все материалы берутся с открытых источников и разрешены без претензий от площадок."
+          },
+          {
+            "title": "Асинхронная коммуникация",
+            "body": "Работаю с авторами с разных часовых поясов на русском и английском языках. Ведём асинхронную коммуникацию благодаря чему вы гарантированно получите свою работу вовремя."
+          },
+          {
+            "title": "Работаю в долгосрок",
+            "body": "Умею брать новые задачи сразу после закрытия предыдущей на длинной дистанции не пропадая. Большинство заказчиков заканчивалось раньше чем заканчивался мой ресурс."
+          },
+          {
+            "title": "Автоматизирую рутинные задачи",
+            "body": "Рутинные задачи по типу сортировки исходников отдаю на самописные плагины, тем самым отдавая больше времени на процесс монтажа а не на рутинные задачи."
+          }
+        ]
+      },
+      "process": {
+        "eyebrow": "КАК МЫ РАБОТАЕМ",
+        "title": "Вся коммуникация с вами осуществляется в 3 этапа",
+        "steps": [
+          {
+            "tc": "ДО ПЕРЕДАЧИ ИСХОДНИКОВ",
+            "title": "Согласование",
+            "body": "На этом этапе обсуждаем задачу, количество исходников, референсы и сроки на выполнение задачи. Допускаю срочные заказы, но ставка на них выше."
+          },
+          {
+            "tc": "ДЕНЬ 1–6",
+            "title": "Процесс монтажа",
+            "body": "После того как я получил исходники начинаю монтаж. Отправляю вам черновые варианты на согласование с правками. Вы видите результат, а не тишину."
+          },
+          {
+            "tc": "ДЕНЬ 7",
+            "title": "Готовый ролик",
+            "body": "Отправляю вам финальную версию на любое хранилище. Ролик на 10 минут с моушеном обычно делается ровно неделю."
+          }
+        ]
+      },
+      "cta": "Обсудить проект",
+      "menu": "Открыть меню",
+      "stats": {
+        "industries": "В таких сферах как - Гейминг, Недвижимость, Личные бренды, Экономика и финансы"
+      },
+      "testimonials": {
+        "eyebrow": "Отзывы",
+        "title": "Моя работа словами клиентов"
+      },
+      "beforeAfter": {
+        "eyebrow": "Motion-графика и работа в 3Д",
+        "title": "The Difference",
+        "before": "До",
+        "after": "После"
+      },
+      "work": {
+        "eyebrow": "Мои работы",
+        "title": "Полнометражные видео",
+        "watch": "Смотреть на YouTube ↗",
+        "showAll": "Показать все",
+        "play": "Смотреть",
+        "thumb": "превью 16:9"
+      },
+      "faq": {
+        "eyebrow": "F.A.Q",
+        "title": "Часто задаваемые вопросы",
+        "items": [
+          {
+            "q": "Сколько стоит ваша работа?",
+            "a": "Точная цена зависит от референсов, количества исходников и сроков сдачи. Нижная граница для полнометражных видео - 200 $, а уже точную цену мы обговариваем в ходе диалога."
+          },
+          {
+            "q": "Сколько занимает монтаж?",
+            "a": "Ролик на 10 минут с умеренным количеством моушн-графики выполняется в пределах недели. Сроки обговариваем заранее, я же со своей стороны гарантирую их соблюдение."
+          },
+          {
+            "q": "Как вам отправлять исходники?",
+            "a": "Любым удобным для вас способом будь то Google Drive, Dropbox, Nextcloud, свой FTP-сервер или сторонний файлообменник. Единственное условие - поддержка высокоскоростной загрузки сервисом."
+          },
+          {
+            "q": "Сколько правок заложено в стоимость?",
+            "a": "Базово в бюджет задачи я закладываю два круга правок. Дальше действуем по согласованию, обычно в таких случах меняется концепция задачи, а не правится текущая."
+          },
+          {
+            "q": "Работаете-ли с заказчиками из-за рубежа?",
+            "a": "Да, я работаю на рынки СНГ и запада на Русском и Английском языках обеспечивая лучшее качество для заказчиков из любой точки земного шара."
+          },
+          {
+            "q": "В ваших работах используются нейросети?",
+            "a": "Если нет явного запроса с вашей стороны то нет. Ни синтеза голоса, ни графики ни вставок. Всё создаётся или находится вручную, без участия генеративного ИИ."
+          }
+        ]
+      },
+      "hero": {
+        "title": "Полный цикл монтажа и моушн-графики: от исходников до финала",
+        "sub": "Беру на себя весь процесс монтажа роликов: сборка, цветокоррекция, визуальная графика и саунд дизайн. Вы отдаёте исходники - получаете готовое видео.",
+        "primary": "Смотреть работы",
+        "secondary": "Шоурил"
+      },
+      "footer": {
+        "copy": "© FARE 2026",
+        "links": [
+          {
+            "label": "Telegram",
+            "href": "https://t.me/fareeditor"
+          },
+          {
+            "label": "Email",
+            "href": "mailto:contact@fareeditor.com"
+          },
+          {
+            "label": "X",
+            "href": "https://x.com/FareEditor"
+          }
+        ]
+      },
+      "noscript": {
+        "banner": "В вашем браузере отключён JavaScript. Для полной работы сайта включите его в настройках."
+      }
+    },
+    "en": {
+      "contact": {
+        "project_type": [
+          {
+            "value": "long_form",
+            "label": "Long-form video (10+ minutes)"
+          },
+          {
+            "value": "motion_graphics",
+            "label": "Motion graphics"
+          },
+          {
+            "value": "series",
+            "label": "Video series"
+          },
+          {
+            "value": "other",
+            "label": "Other"
+          }
+        ],
+        "success": "Request sent. Please expect a reply within 24 hours.",
+        "micro": "I use your details only to respond to your enquiry. I retain them for 90 days, then delete them.",
+        "noscript": "JavaScript is disabled or unavailable in your browser, so the form cannot function properly. If you have disabled JavaScript manually, please enable it, or use a browser that supports it, such as Chrome or Firefox. Alternatively, you can contact me directly by clicking one of the cards below.",
+        "budget": [
+          {
+            "value": "200_500",
+            "label": "$200–500"
+          },
+          {
+            "value": "500_1000",
+            "label": "$500–1,000"
+          },
+          {
+            "value": "1000_2000",
+            "label": "$1,000–2,000"
+          },
+          {
+            "value": "2000_plus",
+            "label": "$2,000+"
+          }
+        ],
+        "hint": "Please specify the platform and your username. For example: @FareEditor on Telegram.",
+        "error": "Unable to send your request. Please check your connection and try again, or contact me directly on Telegram.",
+        "eyebrow": "GET IN TOUCH",
+        "text": "Briefly describe your project.",
+        "button": "Send enquiry",
+        "choose": "Select",
+        "title": "Tell me about your project",
+        "sending": "Sending",
+        "required": "Required field",
+        "labels": {
+          "name": "Your name",
+          "contact": "How can I reach you?",
+          "project_type": "What type of project do you have?",
+          "budget": "What is your budget?",
+          "message": "Briefly describe your project"
+        }
+      },
+      "nav": [
+        "My work",
+        "Process",
+        "Why work with me",
+        "Contact"
+      ],
+      "why": {
+        "eyebrow": "WHY WORK WITH ME?",
+        "title": "More than effective editing. Here is what I bring to your project",
+        "items": [
+          {
+            "title": "No low-quality AI-generated content",
+            "body": "I do not use generative AI unless you explicitly request it. No AI upscaling, synthetic voices or AI-generated images. All materials come from publicly available sources and are cleared for use without platform claims."
+          },
+          {
+            "title": "Asynchronous communication",
+            "body": "I work with creators across time zones in Russian and English. We communicate asynchronously, ensuring your project is delivered on time."
+          },
+          {
+            "title": "Long-term collaboration",
+            "body": "I can move straight from one completed project to the next and remain consistently available over the long term. Most client engagements have ended before my capacity to continue supporting them did."
+          },
+          {
+            "title": "Automated routine tasks",
+            "body": "I automate routine tasks, such as organising source footage, with custom plugins. This frees up more time for editing and reduces time spent on repetitive work."
+          }
+        ]
+      },
+      "process": {
+        "eyebrow": "HOW WE WORK",
+        "title": "Our collaboration follows three stages",
+        "steps": [
+          {
+            "tc": "BEFORE YOU SEND THE FOOTAGE",
+            "title": "Project agreement",
+            "body": "We discuss the brief, the volume of source footage, references and deadlines. I accept urgent projects at a higher rate."
+          },
+          {
+            "tc": "DAYS 1–6",
+            "title": "Editing",
+            "body": "Once I receive the footage, I begin editing. I send drafts for your review and approval, incorporating your feedback. You see progress throughout the process."
+          },
+          {
+            "tc": "DAY 7",
+            "title": "Final delivery",
+            "body": "I deliver the final version via your preferred storage service. A 10-minute video with motion graphics typically takes one full week to complete."
+          }
+        ]
+      },
+      "cta": "Discuss your project",
+      "menu": "Open menu",
+      "stats": {
+        "industries": "Across gaming, real estate, personal brands, economics and finance"
+      },
+      "testimonials": {
+        "eyebrow": "Testimonials",
+        "title": "My work, in my clients' own words."
+      },
+      "beforeAfter": {
+        "eyebrow": "Motion-Graphic and Work in 3D",
+        "title": "The Difference",
+        "before": "Before",
+        "after": "After"
+      },
+      "work": {
+        "eyebrow": "My work",
+        "title": "Long-form videos",
+        "watch": "Watch on YouTube ↗",
+        "showAll": "Show all",
+        "play": "Watch",
+        "thumb": "16:9 preview"
+      },
+      "faq": {
+        "eyebrow": "F.A.Q",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "q": "How much do your services cost?",
+            "a": "The final price depends on the references, the volume of source footage and the delivery deadline. Long-form videos start at $200. We agree on the exact price during our discussion."
+          },
+          {
+            "q": "How long does editing take?",
+            "a": "A 10-minute video with a moderate amount of motion graphics is completed within a week. We agree on deadlines in advance, and I guarantee that I will meet them."
+          },
+          {
+            "q": "How should I send you the footage?",
+            "a": "Use whichever method suits you: Google Drive, Dropbox, Nextcloud, your own FTP server or another file-sharing service. The only requirement is that the service supports high-speed downloads."
+          },
+          {
+            "q": "How many revisions are included in the price?",
+            "a": "I include two rounds of revisions in the project budget as standard. Any further rounds are agreed separately, as these usually involve a change in the project concept rather than refinements to the existing edit."
+          },
+          {
+            "q": "Do you work with international clients?",
+            "a": "Yes. I work with clients in CIS and Western markets in Russian and English, delivering the highest quality for clients anywhere in the world."
+          },
+          {
+            "q": "Do you use AI in your work?",
+            "a": "Only if you explicitly request it. Otherwise, I do not use AI-generated voices, graphics or inserts. Everything is created or sourced manually, without generative AI."
+          }
+        ]
+      },
+      "hero": {
+        "title": "Complete video editing and motion graphics: from raw footage to final delivery",
+        "sub": "I handle the entire editing process: assembly, colour correction, graphics and sound design. You provide the footage and receive a finished video.",
+        "primary": "View my work",
+        "secondary": "Showreel"
+      },
+      "footer": {
+        "copy": "© FARE 2026",
+        "links": [
+          {
+            "label": "Telegram",
+            "href": "https://t.me/fareeditor"
+          },
+          {
+            "label": "Email",
+            "href": "mailto:contact@fareeditor.com"
+          },
+          {
+            "label": "X",
+            "href": "https://x.com/FareEditor"
+          }
+        ]
+      },
+      "noscript": {
+        "banner": "JavaScript is disabled in your browser. Please enable it in your settings to use the full site."
+      }
+    }
+  },
+  "settings": {
+    "status": "Открыт для проектов",
+    "status_en": "Available for projects",
+    "showreel_enabled": false,
+    "showreel_id": "FammQzN2Ffo",
+    "contact_url": "https://t.me/fareeditor",
+    "contact_url_en": "https://x.com/FareEditor",
+    "before_after_enabled": true,
+    "beforeAfter": {
+      "before": {
+        "url": "https://media.fareeditor.com/before-after/before.bc4d19414197.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration_ms": 48120
+      },
+      "after": {
+        "url": "https://media.fareeditor.com/before-after/after.b188f10afe9e.mp4",
+        "width": 1280,
+        "height": 720,
+        "duration_ms": 48120
+      }
+    }
+  },
+  "contacts": {
+    "items": [
+      {
+        "kind": "email",
+        "label_ru": "Почта",
+        "label_en": "Mail",
+        "value": "contact@fareeditor.com",
+        "value_en": "contact@fareeditor.com",
+        "subject_ru": "Связь по рабочей задаче",
+        "subject_en": "Communication regarding a work task"
+      },
+      {
+        "kind": "location",
+        "label_ru": "Локация",
+        "label_en": "Location",
+        "value": "Россия",
+        "value_en": "Russia",
+        "subject_ru": "",
+        "subject_en": ""
+      },
+      {
+        "kind": "telegram",
+        "label_ru": "Telegram",
+        "label_en": "Telegram",
+        "value": "@FareEditor",
+        "value_en": "@FareEditor",
+        "subject_ru": "",
+        "subject_en": ""
+      },
+      {
+        "kind": "twitter",
+        "label_ru": "Twitter",
+        "label_en": "Twitter",
+        "value": "@FareEditor",
+        "value_en": "@FareEditor",
+        "subject_ru": "",
+        "subject_en": ""
+      }
+    ]
+  }
+}
